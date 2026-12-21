@@ -4,7 +4,7 @@ import { supabase } from './supabase'
 export const SMS_CONSENT_VERSION = '2026-12-21.2'
 
 export const SMS_BUSINESS_NAME = 'SonicRing'
-export const SMS_SUPPORT_EMAIL = 'support@bosslabai.com'
+export const SMS_SUPPORT_EMAIL = 'support@sonicring.com'
 
 /**
  * The exact disclosure shown beside the checkbox. This string is also what is

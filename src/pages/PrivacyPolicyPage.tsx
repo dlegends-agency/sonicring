@@ -103,7 +103,7 @@ export function PrivacyPolicyPage() {
         to any message to unsubscribe; we will confirm and stop sending
         non-essential texts to that number. Reply <strong>HELP</strong> for
         assistance, or email{' '}
-        <a href="mailto:support@bosslabai.com">support@bosslabai.com</a>.
+        <a href="mailto:support@sonicring.com">support@sonicring.com</a>.
       </p>
       <p>
         <strong>
@@ -177,7 +177,7 @@ export function PrivacyPolicyPage() {
       <p>
         If you have questions about this Privacy Policy or our data practices,
         contact SonicRing at{' '}
-        <a href="mailto:support@bosslabai.com">support@bosslabai.com</a>.
+        <a href="mailto:support@sonicring.com">support@sonicring.com</a>.
       </p>
     </LegalPage>
   )
