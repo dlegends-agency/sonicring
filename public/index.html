@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- SMS consent logging: public Supabase URL + publishable (anon) key. Required for opt-ins to be recorded. -->
+<meta name="sr-supabase-url" content="https://zbaikgwstezkztpxclhd.supabase.co">
+<meta name="sr-supabase-anon-key" content="">
 <!-- Google tag (GA4) + Facebook Pixel, same IDs as the main site -->
 <script src="/office/tracking.js"></script>
 <meta name="theme-color" content="#0d0f1c">
@@ -553,6 +556,10 @@
               <option value="pro">Pro - Up to 10 AI Employees - $799/mo</option>
               <option value="enterprise">Enterprise - Custom</option>
             </select>
+          </label>
+          <label class="sms-consent">
+            <input type="checkbox" name="sms_consent" value="yes">
+            <span><span class="sms-consent-text">I agree to receive SMS text messages from SonicRing regarding my waitlist spot, early-access and launch updates, account and scheduling notices, and customer support. Message frequency varies. Message and data rates may apply. Reply STOP to opt out and HELP for assistance. Consent is not a condition of purchase. We will text you once to confirm; reply YES to complete your sign-up.</span> See our <a href="/office/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> and <a href="/office/terms-and-conditions/#sms-terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>. Optional.</span>
           </label>
           <button class="pill early-btn" type="submit">Reserve My Spot</button>
           <p class="early-fine">No spam. We will only send important SonicRing updates.</p>

@@ -1,8 +1,15 @@
+import { useEffect } from 'react'
 import { LegalPage } from '../components/LegalPage'
 
 export function TermsPage() {
+  useEffect(() => {
+    if (window.location.hash === '#sms-terms') {
+      document.getElementById('sms-terms')?.scrollIntoView()
+    }
+  }, [])
+
   return (
-    <LegalPage title="Terms & Conditions" updated="August 4, 2026">
+    <LegalPage title="Terms & Conditions" updated="December 21, 2026">
       <p>
         These Terms &amp; Conditions (&quot;Terms&quot;) govern your access to
         and use of the SonicRing website and related services (the
@@ -37,8 +44,52 @@ export function TermsPage() {
         By submitting your name and email through our opt-in forms, you consent
         to receive the requested materials and related communications about
         SonicRing. You may unsubscribe from marketing emails at any time using the
-        link in those emails or by contacting us.
+        link in those emails or by contacting us. Providing a phone number does
+        not enroll you in text messages; see the SMS Terms below, which apply
+        only if you separately opt in.
       </p>
+
+      <h2 id="sms-terms">4A. SMS Terms (SonicRing SMS Messaging Program)</h2>
+      <p>
+        <strong>Program name:</strong> SonicRing SMS Messaging Program.
+      </p>
+      <p>
+        <strong>Program description:</strong> Customers who explicitly opt in
+        may receive SMS messages from SonicRing relating to service requests,
+        waitlist and early-access updates, appointment confirmations, scheduling
+        updates, account notices, customer support, and other purposes disclosed
+        at the time of opt-in. You opt in by checking the separate, optional SMS
+        consent box on our forms. Consent is optional, is not a condition of
+        purchase, and is separate from your acceptance of these Terms.
+      </p>
+      <p>
+        <strong>Double opt-in:</strong> after you check the box we send one text
+        asking you to reply <strong>YES</strong> to confirm. We do not send you
+        other messages under this program unless you reply YES. If you do not
+        reply, you are not enrolled.
+      </p>
+      <ul>
+        <li>Message frequency varies.</li>
+        <li>Message and data rates may apply.</li>
+        <li>
+          Reply <strong>STOP</strong> at any time to unsubscribe. You may receive
+          one final message confirming your opt-out.
+        </li>
+        <li>
+          Reply <strong>HELP</strong> for assistance. For additional support,
+          contact us at{' '}
+          <a href="mailto:support@bosslabai.com">support@bosslabai.com</a>.
+        </li>
+        <li>
+          Mobile carriers are not liable for delayed or undelivered messages.
+        </li>
+        <li>SMS consent is not a condition of purchase.</li>
+        <li>
+          See our <a href="/privacy-policy">Privacy Policy</a> for how we handle
+          your phone number and opt-in information. We do not sell or share SMS
+          opt-in data with third parties for marketing purposes.
+        </li>
+      </ul>
 
       <h2>5. Subscriptions, Pricing, and Payments</h2>
       <p>

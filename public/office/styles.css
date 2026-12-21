@@ -639,3 +639,9 @@ strong { color: var(--white); font-weight: 600; }
   .tst-track { animation: none; }
   .tst-row { overflow-x: auto; }
 }
+
+/* SMS consent checkbox: optional, unchecked by default */
+.early-form label.sms-consent { display: flex; align-items: flex-start; gap: 10px; font-size: 12px; font-weight: 400; line-height: 1.5; color: rgba(255,255,255,.72); cursor: pointer; text-align: left; }
+.early-form label.sms-consent input { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; padding: 0; accent-color: var(--cyan, #36d6ff); cursor: pointer; }
+.early-form label.sms-consent a { color: var(--cyan, #36d6ff); text-decoration: underline; }
+@media (max-width: 640px) { .early-form label.sms-consent input { width: 24px; height: 24px; } }

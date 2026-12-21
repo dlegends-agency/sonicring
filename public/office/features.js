@@ -200,6 +200,43 @@
   }
 })();
 
+// Logs an explicit SMS opt-in to the append-only sms_consent_events table
+// (Supabase REST). Time, IP and user agent are stamped server-side. Never
+// called for an unchecked box: no record means "not opted in".
+const SMS_CONSENT_VERSION = "2026-12-21.2";
+function recordSmsConsent(form) {
+  const url = document.querySelector('meta[name="sr-supabase-url"]')?.content;
+  const key = document.querySelector('meta[name="sr-supabase-anon-key"]')?.content;
+  if (!url || !key) { console.warn("SMS consent not recorded: Supabase URL/key meta tags are empty."); return; }
+  const phone = form.phone.value.trim();
+  fetch(url.replace(/\/$/, "") + "/rest/v1/sms_consent_events", {
+    method: "POST",
+    keepalive: true,
+    headers: { "Content-Type": "application/json", apikey: key, Authorization: "Bearer " + key, Prefer: "return=minimal" },
+    body: JSON.stringify({
+      customer_name: form.business_name.value.trim(),
+      phone_raw: phone,
+      phone_e164: phone,
+      event_type: "opt_in",
+      consent_status: "opted_in",
+      consent_method: "web_form_checkbox",
+      consent_text: form.querySelector(".sms-consent-text").textContent.trim(),
+      consent_text_version: SMS_CONSENT_VERSION,
+      source_url: location.href,
+      form_id: "homepage-waitlist",
+    }),
+  }).then((r) => {
+    if (!r.ok) { console.error("SMS consent not recorded", r.status); return; }
+    // Double opt-in: ask the server to text "Reply YES to confirm".
+    return fetch(url.replace(/\/$/, "") + "/functions/v1/sms-send-confirmation", {
+      method: "POST",
+      keepalive: true,
+      headers: { "Content-Type": "application/json", apikey: key, Authorization: "Bearer " + key },
+      body: JSON.stringify({ phone }),
+    });
+  }).catch((e) => console.error("SMS consent not recorded", e));
+}
+
 // Waitlist form: validate, then show the thank-you state.
 // TODO: send the data to your email/CRM service before showing the success state.
 (() => {
@@ -214,6 +251,9 @@
       if (bad && ok) { field.focus(); ok = false; }
     }
     if (!ok) return;
+    // SMS consent is optional: record it only if the box was actively checked.
+    const sms = form.querySelector('input[name="sms_consent"]');
+    if (sms && sms.checked) recordSmsConsent(form);
     window.srTrack?.lead({ content_name: "waitlist", business_type: form.business_type.value, plan_interest: form.plan_interest.value });
     form.hidden = true;
     form.parentElement.querySelector(".early-done").hidden = false;

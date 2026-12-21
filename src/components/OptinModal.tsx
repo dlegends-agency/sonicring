@@ -1,5 +1,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { industries } from '../data'
+import { SmsConsentField } from './SmsConsentField'
+import { recordSmsConsent } from '../lib/smsConsent'
 import { runFormSubmitAutomations } from '../lib/automationEngine'
 import { supabase, type Contact } from '../lib/supabase'
 import { trackLead } from '../lib/tracking'
@@ -16,6 +18,7 @@ export function OptinModal({ open, onClose }: OptinModalProps) {
   const [businessEmail, setBusinessEmail] = useState('')
   const [businessType, setBusinessType] = useState('')
   const [phone, setPhone] = useState('')
+  const [smsConsent, setSmsConsent] = useState(false)
   const [submitting, setSubmitting] = useState(false)
   const [submitted, setSubmitted] = useState(false)
   const [error, setError] = useState('')
@@ -51,6 +54,7 @@ export function OptinModal({ open, onClose }: OptinModalProps) {
         setBusinessEmail('')
         setBusinessType('')
         setPhone('')
+        setSmsConsent(false)
       }, 220)
       return () => window.clearTimeout(resetTimer)
     }
@@ -87,6 +91,17 @@ export function OptinModal({ open, onClose }: OptinModalProps) {
       setSubmitting(false)
       setError('Something went wrong. Please try again.')
       return
+    }
+
+    // SMS consent is optional and recorded only when the box was actively checked.
+    if (smsConsent && trimmedPhone) {
+      const { error: consentError } = await recordSmsConsent({
+        contactId: (contact as Contact).id,
+        name: trimmedName,
+        phone: trimmedPhone,
+        formId: 'waitlist-popup',
+      })
+      if (consentError) console.error('SMS consent not recorded', consentError)
     }
 
     try {
@@ -212,6 +227,12 @@ export function OptinModal({ open, onClose }: OptinModalProps) {
                 disabled={submitting}
               />
             </label>
+
+            <SmsConsentField
+              checked={smsConsent}
+              onChange={setSmsConsent}
+              disabled={submitting}
+            />
 
             {error ? <p className="optin-error">{error}</p> : null}
 
