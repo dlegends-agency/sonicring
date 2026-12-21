@@ -78,7 +78,7 @@ export function TermsPage() {
         <li>
           Reply <strong>HELP</strong> for assistance. For additional support,
           contact us at{' '}
-          <a href="mailto:support@bosslabai.com">support@bosslabai.com</a>.
+          <a href="mailto:support@sonicring.com">support@sonicring.com</a>.
         </li>
         <li>
           Mobile carriers are not liable for delayed or undelivered messages.

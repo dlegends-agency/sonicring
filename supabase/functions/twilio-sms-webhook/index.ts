@@ -15,7 +15,7 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 import { normalizePhone } from "../_shared/smsConsent.ts";
 
 const BUSINESS = "SonicRing";
-const SUPPORT_EMAIL = "support@bosslabai.com";
+const SUPPORT_EMAIL = "support@sonicring.com";
 
 const STOP_WORDS = new Set(["STOP", "STOPALL", "UNSUBSCRIBE", "CANCEL", "END", "QUIT", "REVOKE", "OPTOUT"]);
 const START_WORDS = new Set(["START", "UNSTOP"]);
