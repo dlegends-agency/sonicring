@@ -2853,3 +2853,39 @@
   }
 
 }
+
+/* ——— SMS consent checkbox (optional, unchecked by default) ——— */
+.sms-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+}
+
+.sms-consent__box {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: #36d6ff;
+  cursor: pointer;
+}
+
+.sms-consent__text {
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.72);
+  cursor: pointer;
+}
+
+.sms-consent__links a {
+  color: #36d6ff;
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .sms-consent__box {
+    width: 24px;
+    height: 24px;
+  }
+}
