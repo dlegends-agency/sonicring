@@ -33,6 +33,146 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/office/styles.css">
 <link rel="stylesheet" href="/demo/demo.css">
+<!-- Structured data (schema.org). Prices and FAQ text must match the visible page;
+     update both together. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sonicring.com/#org",
+      "name": "SonicRing",
+      "url": "https://sonicring.com/",
+      "logo": "https://sonicring.com/office/assets/sonicring-logo.png",
+      "email": "support@sonicring.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sonicring.com/#website",
+      "name": "SonicRing",
+      "url": "https://sonicring.com/",
+      "publisher": {
+        "@id": "https://sonicring.com/#org"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sonicring.com/#software",
+      "name": "SonicRing",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "SonicRing deploys a full team of AI employees into your business. Every call answered, every lead followed up, every appointment booked.",
+      "url": "https://sonicring.com/",
+      "publisher": {
+        "@id": "https://sonicring.com/#org"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter",
+          "price": "299",
+          "priceCurrency": "USD",
+          "url": "https://sonicring.com/plan/?plan=starter",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "299",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Growth",
+          "price": "499",
+          "priceCurrency": "USD",
+          "url": "https://sonicring.com/plan/?plan=growth",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "499",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "799",
+          "priceCurrency": "USD",
+          "url": "https://sonicring.com/plan/?plan=pro",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "799",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sonicring.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this a mockup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 3D office is an illustration of how SonicRing works. The work behind it is real: each AI employee answers calls, follows up on leads, books appointments and handles customer questions for your business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an AI account or any technical setup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every plan comes with AI built in, so your AI employees can start working from the first minute. No separate AI subscription and no technical setup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can my AI employees work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Voice, SMS and email. They answer your phone, text and email customers back, follow up on every lead, book appointments into your calendar and answer questions 24/7, while you stay on the job."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try it now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. SonicRing is in early access. Join the waitlist above to get in before the public launch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does it launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Soon. Waitlist members hear first, and get special launch pricing."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
