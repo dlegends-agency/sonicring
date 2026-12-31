@@ -26,6 +26,7 @@ Channels: voice, SMS and email. Every plan has AI built in; no separate AI subsc
 - [Home](https://sonicring.com/): what SonicRing does, the AI team, pricing, FAQ and the waitlist.
 - [Plans & pricing](https://sonicring.com/plan/): full plan comparison.
 - [Live demo](https://sonicring.com/demo/): hear the AI receptionist answer a call for your business.
+- [AI receptionist for plumbers](https://sonicring.com/ai-receptionist-for-plumbers/): how SonicRing's 5 AI employees handle burst pipe calls, water heater quote follow-ups, and reviews for plumbing shops.
 - [Privacy Policy](https://sonicring.com/office/privacy-policy/)
 - [Terms & Conditions](https://sonicring.com/office/terms-and-conditions/)
 

@@ -2,8 +2,11 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /checkout
+Disallow: /funnel
 Disallow: /onboarding
 Disallow: /mission-control
+Disallow: /report-audit
 Disallow: /office/admin
+Disallow: /office/report-audit
 
 Sitemap: https://sonicring.com/sitemap.xml
