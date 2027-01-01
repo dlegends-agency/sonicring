@@ -1,6 +1,8 @@
-/* /ai-receptionist-for-plumbers/ (loaded after /office/styles.css + /office/legal.css) */
+/* Shared trade landing page styles (loaded after /office/styles.css + /office/legal.css) */
 .trade-page { padding-bottom: 0; }
 .trade-hero { padding: 72px 0 64px; text-align: center; }
+.trade-hero .container,
+.trade-section .container { min-width: 0; }
 .trade-hero .kicker { margin-left: auto; margin-right: auto; }
 .trade-hero h1 { font-size: clamp(32px, 4.8vw, 58px); line-height: 1.04; max-width: 940px; margin: 0 auto; }
 .trade-hero .lede { max-width: 680px; margin-left: auto; margin-right: auto; line-height: 1.65; }
@@ -8,6 +10,7 @@
 .trade-actions .pill { white-space: nowrap; gap: 8px; }
 .trade-actions a:focus-visible,
 .trade-body a:focus-visible,
+.trade-section a:focus-visible,
 .foot-links a:focus-visible,
 .legal-head a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
 .trade-sublink { margin-top: 16px; font-size: 14px; color: var(--muted); }
@@ -24,7 +27,7 @@
 
 .trade-math { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 12px 0; }
 .trade-stat { padding: 20px; border-radius: 18px; background: var(--ink-2); border: 1px solid rgba(255,255,255,.08); }
-.trade-stat b { display: block; font-size: clamp(24px, 3vw, 32px); font-weight: 800; letter-spacing: -.03em; color: var(--white); }
+.trade-stat b { display: block; font-size: clamp(22px, 2.5vw, 30px); font-weight: 800; letter-spacing: -.03em; color: var(--white); }
 .trade-stat span { display: block; margin-top: 6px; font-size: 13.5px; color: var(--muted); }
 
 .crew-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
