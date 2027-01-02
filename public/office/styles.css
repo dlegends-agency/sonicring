@@ -378,6 +378,7 @@ strong { color: var(--white); font-weight: 600; }
 
 /* ===== Early access / waitlist (footer) ===== */
 .early { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: start; padding: 72px 0 80px; border-bottom: 1px solid rgba(255,255,255,.08); margin-bottom: 28px; text-align: left; }
+.early > * { min-width: 0; }
 .early-title { font-size: clamp(32px, 3.6vw, 48px); line-height: 1.05; }
 .early .lede { color: var(--muted); max-width: 560px; }
 .perks { list-style: none; display: grid; gap: 14px; margin-top: 32px; }
@@ -397,8 +398,9 @@ strong { color: var(--white); font-weight: 600; }
 .spots i { width: 7px; height: 7px; border-radius: 50%; background: var(--magenta); animation: online 1.6s infinite; box-shadow: 0 0 0 0 rgba(240,60,255,.6); }
 
 .early-form { display: grid; gap: 14px; margin-top: 24px; }
-.early-form label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.8); }
+.early-form label { display: grid; gap: 6px; min-width: 0; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.8); }
 .early-form input, .early-form select {
+  width: 100%; max-width: 100%; min-width: 0;
   height: 48px; padding: 0 16px; border-radius: 12px; font: inherit; font-size: 15px; font-weight: 400; color: var(--white);
   background: rgba(255,255,255,.04); border: 1.5px solid rgba(255,255,255,.12); transition: border-color .2s, background .2s;
 }
@@ -431,7 +433,7 @@ strong { color: var(--white); font-weight: 600; }
 /* ===== Legal footer ===== */
 .foot-bottom { padding: 48px 0 40px; }
 .foot-legal { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
-.foot-links { display: flex; gap: 10px; align-items: center; font-size: 14px; color: rgba(255,255,255,.4); }
+.foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; align-items: center; font-size: 14px; color: rgba(255,255,255,.4); }
 .foot-links a { color: rgba(255,255,255,.75); transition: color .2s; }
 .foot-links a:hover { color: var(--cyan); }
 .foot-copy { font-size: 14px; color: var(--muted); }

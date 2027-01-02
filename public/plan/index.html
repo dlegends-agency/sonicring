@@ -28,6 +28,100 @@
 <link rel="stylesheet" href="/office/styles.css">
 <link rel="stylesheet" href="/office/legal.css">
 <link rel="stylesheet" href="plan.css">
+<!-- Structured data (schema.org). Prices and FAQ text must match the visible page;
+     update both together. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sonicring.com/#software",
+      "name": "SonicRing",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "SonicRing deploys a full team of AI employees into your business. Every call answered, every lead followed up, every appointment booked.",
+      "url": "https://sonicring.com/",
+      "publisher": {
+        "@id": "https://sonicring.com/#org"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter",
+          "price": "299",
+          "priceCurrency": "USD",
+          "url": "https://sonicring.com/plan/?plan=starter",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "299",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Growth",
+          "price": "499",
+          "priceCurrency": "USD",
+          "url": "https://sonicring.com/plan/?plan=growth",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "499",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "799",
+          "priceCurrency": "USD",
+          "url": "https://sonicring.com/plan/?plan=pro",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "799",
+            "priceCurrency": "USD",
+            "unitCode": "MON",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sonicring.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Plans & Pricing",
+          "item": "https://sonicring.com/plan/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -214,7 +308,15 @@
   <div class="container">
     <div class="foot-legal">
       <img class="logo-img logo-foot" src="/office/assets/sonicring-logo.png" alt="SonicRing" width="1224" height="410">
-      <nav class="foot-links" aria-label="Legal">
+      <nav class="foot-links" aria-label="Pages and legal">
+        <a href="/demo/">Live Demo</a>
+        <span aria-hidden="true">·</span>
+        <a href="/ai-receptionist-for-plumbers/">For Plumbers</a>
+        <span aria-hidden="true">·</span>
+        <a href="/ai-receptionist-for-hvac/">For HVAC</a>
+        <span aria-hidden="true">·</span>
+        <a href="/gohighlevel-alternative/">GoHighLevel Alternative</a>
+        <span aria-hidden="true">·</span>
         <a href="/office/privacy-policy/">Privacy Policy</a>
         <span aria-hidden="true">·</span>
         <a href="/office/terms-and-conditions/">Terms &amp; Conditions</a>
