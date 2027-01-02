@@ -28,6 +28,7 @@ Channels: voice, SMS and email. Every plan has AI built in; no separate AI subsc
 - [Live demo](https://sonicring.com/demo/): hear the AI receptionist answer a call for your business.
 - [AI receptionist for plumbers](https://sonicring.com/ai-receptionist-for-plumbers/): how SonicRing's 5 AI employees handle burst pipe calls, water heater quote follow-ups, and reviews for plumbing shops.
 - [AI answering service for HVAC](https://sonicring.com/ai-receptionist-for-hvac/): how SonicRing's 5 AI employees answer no-heat and no-AC calls 24/7, follow up on system quotes, and request reviews for HVAC contractors.
+- [GoHighLevel alternative for contractors](https://sonicring.com/gohighlevel-alternative/): side-by-side comparison of SonicRing vs. GoHighLevel AI Employee pricing, setup, and bundled trade features (as of Jan 1, 2027).
 - [Privacy Policy](https://sonicring.com/office/privacy-policy/)
 - [Terms & Conditions](https://sonicring.com/office/terms-and-conditions/)
 

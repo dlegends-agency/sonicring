@@ -14,7 +14,11 @@
 .foot-links a:focus-visible,
 .legal-head a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
 .trade-sublink { margin-top: 16px; font-size: 14px; color: var(--muted); }
-.trade-sublink a { color: #8fd0ff; text-decoration: underline; text-underline-offset: 3px; }
+.trade-sublink a,
+.trade-prose a,
+.crew-card a,
+.proof-card a,
+.trade-section .lede a { color: #8fd0ff; text-decoration: underline; text-underline-offset: 3px; }
 
 .ec { font-style: normal; color: #8fd0ff; font-weight: 600; }
 .light .ec { color: var(--blue); }
@@ -45,8 +49,11 @@
 
 .proof-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 28px; }
 .proof-card { padding: 24px; border-radius: 20px; background: var(--ink-2); border: 1px solid rgba(255,255,255,.08); display: flex; flex-direction: column; gap: 12px; }
+.proof-card h3 { font-size: 20px; line-height: 1.25; color: var(--white); }
+.proof-card p { font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,.82); }
 .proof-card blockquote { font-size: 16px; line-height: 1.6; color: rgba(255,255,255,.88); }
 .proof-card cite { font-style: normal; font-size: 14px; font-weight: 700; color: #8fd0ff; }
+.proof-grid + .proof-banner { margin-top: 24px; }
 .proof-banner { margin-top: 24px; padding: 22px 24px; border-radius: 20px; background: linear-gradient(135deg, rgba(25,211,255,.12), rgba(139,60,255,.16)); border: 1px solid rgba(139,60,255,.35); }
 .proof-banner b { display: block; font-size: 18px; color: var(--white); }
 .proof-banner span { display: block; margin-top: 4px; font-size: 14px; color: rgba(255,255,255,.78); }
